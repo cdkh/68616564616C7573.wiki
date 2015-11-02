@@ -37,9 +37,10 @@ Für mich ergeben sich derzeit folgende (mögliche) Gruppen mit den daruntersteh
 * Code nach und nach rüber bringen
 
 ##Coding
-(übrige Teilnehmer)
+(übrige Teilnehmer, Heiko)
 * ToDo-Liste im Blick haben
 * alternative Verfahren implementieren (kleine (Richardson) und große Löser (Mehrgitter), Codevorlage wird bald kommen)
 * nach Absprache mit Team Vision: ggf schon Geometrie einlesen angehen
+* Matrix Assemblierung (direkt mit (einfacher) Geometrie einlesen s.o.) (Heiko)
 
 Änderungen / Ergänzungen sind gerne gesehen und erwünscht!
