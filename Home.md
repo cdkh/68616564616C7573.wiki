@@ -1,7 +1,5 @@
 Welcome to the stuprotm1516 wiki!
 
-Den Link zur ToDo Liste gibts Rechts ->
-
 Überblick Wiki
 
 [Home](https://github.com/VeegY/stuprotm1516/wiki)
