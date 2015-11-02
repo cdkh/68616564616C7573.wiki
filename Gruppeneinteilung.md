@@ -13,6 +13,7 @@ Für mich ergeben sich derzeit folgende (mögliche) Gruppen mit den daruntersteh
 * Codeeinteilung (Aufteilung des Codes in geeignete Ordner -> cmake anpassen)
 * cmake lauffähig machen und unit-Tests erstellen
 * doxygen etablieren
+
 -> sollte so schnell es geht die Arbeit aufnehmen
 
 ##Vision und Planung
@@ -21,6 +22,7 @@ Für mich ergeben sich derzeit folgende (mögliche) Gruppen mit den daruntersteh
 * Zielsetzung des Projekts
 * Literaturrecherche (passende Gleichungen und Verfahren finden)
 * benötigte Codefeatures ausmachen (ToDo-Liste stets aktualisieren)
+
 -> sollte so schnell es geht die Arbeit aufnehmen
 
 ##MPI
