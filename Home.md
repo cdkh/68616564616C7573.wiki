@@ -1,7 +1,8 @@
 Welcome to the stuprotm1516 wiki!
 
-Test
+Den Link zur ToDo Liste gibts Rechts ->
 
-Ich hoffe bei Aenderungen hier werden keine Mails verschickt.
+Überblick Wiki
 
-Das hier waere auch ein guter Ort um ne Roadmap und Aufgaben(verteilungen) zu dokumentieren.
+[Home](https://github.com/VeegY/stuprotm1516/wiki)
+* [ToDo-Liste(Alpha)](https://github.com/VeegY/stuprotm1516/wiki/ToDo-Liste%28Alpha%29)
