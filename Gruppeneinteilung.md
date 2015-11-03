@@ -32,7 +32,7 @@ Für mich ergeben sich derzeit folgende (mögliche) Gruppen mit den daruntersteh
 * Code nach und nach rüber bringen
 
 ##GPU
-(2-3 Teilnehmer)
+(2-3 Teilnehmer, Enno, Jonas)
 * cmake / build-system anpassen
 * Code nach und nach rüber bringen
 
