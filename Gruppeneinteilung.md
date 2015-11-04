@@ -17,7 +17,7 @@ Für mich ergeben sich derzeit folgende (mögliche) Gruppen mit den daruntersteh
 -> sollte so schnell es geht die Arbeit aufnehmen
 
 ##Vision und Planung
-(3-4 Teilnehmer, anfangs ggf mehr: Justus)
+(3-4 Teilnehmer, anfangs ggf mehr: Justus, Christoph)
 * zuerst mit den anderen Teilnehmern absprechen, was fehlt / schon gemacht wird
 * Zielsetzung des Projekts
 * Literaturrecherche (passende Gleichungen und Verfahren finden)
