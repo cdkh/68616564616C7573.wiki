@@ -1,3 +1,26 @@
+Neue Version vom 04.11.2015
+
+Gruppen:
+Projektmanagement
+
+-Christoph, Daniel, Kevin
+
+Einlesen der Dateien
+
+-Marius, Justus, Thomas, Heiko
+
+Assemblierung der zulösenden Matrix
+
+-Enno, Simon
+
+Löser
+
+-Jonas, David, Micha
+
+Visualisierung (vorerst leer)
+
+
+-----------------------------------------
 Da ich eine etwas andere Idee für eine weitere Vorgehensweise habe bzw eine Gruppeneinteilung vorschlagen möchte, habe ich dafür mal diese Seite erstellt, um euch das vorzustellen.
 Ich würde vorschlagen, es trägt sich jeder mit Namen hinter die Zeile mit den Teilnehmerzahlen ein.
 Für mich ergeben sich derzeit folgende (mögliche) Gruppen mit den darunterstehenden Aufgaben:
