@@ -26,18 +26,18 @@ Für mich ergeben sich derzeit folgende (mögliche) Gruppen mit den daruntersteh
 -> sollte so schnell es geht die Arbeit aufnehmen
 
 ##MPI
-(2-3 Teilnehmer)
+(2-3 Teilnehmer:Kevin)
 * MPI lauffähig machen
 * cmake / build-system anpassen
 * Code nach und nach rüber bringen
 
 ##GPU
-(2-3 Teilnehmer, Enno, Jonas)
+(2-3 Teilnehmer: Enno, Jonas)
 * cmake / build-system anpassen
 * Code nach und nach rüber bringen
 
 ##Coding
-(übrige Teilnehmer, Heiko)
+(übrige Teilnehmer: Heiko)
 * ToDo-Liste im Blick haben
 * alternative Verfahren implementieren (kleine (Richardson) und große Löser (Mehrgitter), Codevorlage wird bald kommen)
 * nach Absprache mit Team Vision: ggf schon Geometrie einlesen angehen
